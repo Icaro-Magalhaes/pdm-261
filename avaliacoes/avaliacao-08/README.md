@@ -143,6 +143,17 @@ Foram verificados:
 
 ## 7. Conclusão
 
+## 8. Utilização de Inteligência Artificial Generativa
+
+Conforme orientação do professor, foi utilizado o Google Gemini para a elaboração do tutorial inicial de desenvolvimento da aplicação.
+
+### Prompt utilizado
+
+> Crie um tutorial completo e passo a passo para desenvolver uma aplicação em Dart e Flutter que implemente um carrinho de compras utilizando gerenciamento de estado com Provider.
+
+O tutorial gerado serviu como base para a implementação do aplicativo, com apoio complementar do ChatGPT durante a configuração, execução, testes e documentação do projeto.
+
+
 O desenvolvimento desta aplicação possibilitou compreender a utilização do Provider para o gerenciamento de estado em Flutter, demonstrando como diferentes telas podem compartilhar informações e atualizar dinamicamente seus componentes.
 
 A aplicação foi executada com sucesso em um dispositivo móvel físico, demonstrando na prática as principais funcionalidades propostas para a avaliação.
